@@ -36,7 +36,7 @@ const chants = [
     annee: "2021",
     langue: "Ewondo",
     paroles: "paroles/veu-ma-ngul-dzoue.txt",
-    tonalité: "",
+    tonalité: "Do",
     audio: ""
   },
   {
@@ -46,7 +46,7 @@ const chants = [
     annee: "2021",
     langue: "Français",
     paroles: "paroles/el-adonai.txt",
-    tonalité: "",
+    tonalité: "Mi",
     audio: ""
   },
   {
