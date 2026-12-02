@@ -2288,5 +2288,55 @@ const chants = [
     paroles: "paroles/fallen-in-love.txt",
     tonalité: "",
     audio: ""
+  },
+  {
+    id: 230,
+    titre: "C'est Dieu",
+    auteur: "Benny Emmanuelle",
+    annee: "2025",
+    langue: "Français",
+    paroles: "paroles/c-est-dieu.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 231,
+    titre: "Prend moi tout Jésus",
+    auteur: "Benny Emmanuelle",
+    annee: "2025",
+    langue: "Français",
+    paroles: "paroles/prend-moi-tout-jesus.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 232,
+    titre: "Fire",
+    auteur: "Benny Emmanuelle",
+    annee: "2025",
+    langue: "Anglais",
+    paroles: "paroles/fire.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 233,
+    titre: "Have Mercy",
+    auteur: "Benny Emmanuelle",
+    annee: "2025",
+    langue: "Anglais",
+    paroles: "paroles/have-mercy.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 234,
+    titre: "Il est là",
+    auteur: "Benny Emmanuelle",
+    annee: "2025",
+    langue: "Français",
+    paroles: "paroles/il-est-la-benny.txt",
+    tonalité: "",
+    audio: ""
   }
 ];
