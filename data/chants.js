@@ -2338,5 +2338,45 @@ const chants = [
     paroles: "paroles/il-est-la-benny.txt",
     tonalité: "",
     audio: ""
+  },
+  {
+    id: 235,
+    titre: "Digne notre Dieu",
+    auteur: "Ngo YETNA Pascale",
+    annee: "2026",
+    langue: "Français",
+    paroles: "paroles/digne-notre-dieu.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 236,
+    titre: "J'ai mis ma vie en Jésus",
+    auteur: "Ngo YETNA Pascale",
+    annee: "2026",
+    langue: "Français",
+    paroles: "paroles/j-ai-mis-ma-vie-en-jesus.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 237,
+    titre: "Sans toi",
+    auteur: "Ngo YETNA Pascale",
+    annee: "2026",
+    langue: "Français",
+    paroles: "paroles/sans-toi.txt",
+    tonalité: "",
+    audio: ""
+  },
+  {
+    id: 238,
+    titre: "Je te fais confiance 2",
+    auteur: "Ngo YETNA Pascale",
+    annee: "2026",
+    langue: "Français",
+    paroles: "paroles/je-te-fais-confiance-2.txt",
+    tonalité: "",
+    audio: ""
   }
 ];
